@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Currency Converter</title>
+</head>
+<body>
+
+<h2>Currency Converter</h2>
+
+From:
+<select id="fromCurrency"></select>
+
+To:
+<select id="toCurrency"></select>
+
+Amount:
+<input type="number" id="amount">
+
+<button onclick="convert()">Convert</button>
+
+<p id="result"></p>
+
+<hr>
+
+<h3>Exchange Rate</h3>
+
+From:
+<select id="rateFrom"></select>
+
+To:
+<select id="rateTo"></select>
+
+<button onclick="getRate()">Get Rate</button>
+
+<p id="rateResult"></p>
+
+<script>
+const currencies = ["USD","INR","SGD","EUR","GBP","JPY"];
+const API = "http://localhost:3000";
+
+function load() {
+  currencies.forEach(c => {
+    fromCurrency.innerHTML += `<option>${c}</option>`;
+    toCurrency.innerHTML += `<option>${c}</option>`;
+    rateFrom.innerHTML += `<option>${c}</option>`;
+    rateTo.innerHTML += `<option>${c}</option>`;
+  });
+}
+load();
+
+function convert() {
+  fetch(`${API}/convert?from=${fromCurrency.value}&to=${toCurrency.value}&amount=${amount.value}`)
+    .then(res => res.json())
+    .then(data => {
+      result.innerText =
+        `${data.amount} ${data.from} = ${data.convertedAmount} ${data.to}`;
+    });
+}
+
+function getRate() {
+  fetch(`${API}/rate?from=${rateFrom.value}&to=${rateTo.value}`)
+    .then(res => res.json())
+    .then(data => {
+      rateResult.innerText =
+        `1 ${data.from} = ${data.rate} ${data.to}`;
+    });
+}
+</script>
+
+</body>
+</html>

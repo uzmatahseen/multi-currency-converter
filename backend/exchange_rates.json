@@ -1,0 +1,43 @@
+[
+  {"from":"USD","to":"INR","rate":83.00},
+  {"from":"INR","to":"USD","rate":0.012},
+
+  {"from":"USD","to":"SGD","rate":1.35},
+  {"from":"SGD","to":"USD","rate":0.74},
+
+  {"from":"USD","to":"EUR","rate":0.92},
+  {"from":"EUR","to":"USD","rate":1.08},
+
+  {"from":"USD","to":"GBP","rate":0.79},
+  {"from":"GBP","to":"USD","rate":1.27},
+
+  {"from":"USD","to":"JPY","rate":148.50},
+  {"from":"JPY","to":"USD","rate":0.0067},
+
+  {"from":"INR","to":"EUR","rate":0.011},
+  {"from":"EUR","to":"INR","rate":89.0},
+
+  {"from":"INR","to":"GBP","rate":0.0095},
+  {"from":"GBP","to":"INR","rate":105.0},
+
+  {"from":"INR","to":"JPY","rate":1.79},
+  {"from":"JPY","to":"INR","rate":0.56},
+
+  {"from":"SGD","to":"EUR","rate":0.66},
+  {"from":"EUR","to":"SGD","rate":1.52},
+
+  {"from":"SGD","to":"GBP","rate":0.58},
+  {"from":"GBP","to":"SGD","rate":1.72},
+
+  {"from":"SGD","to":"JPY","rate":110.0},
+  {"from":"JPY","to":"SGD","rate":0.0091},
+
+  {"from":"EUR","to":"GBP","rate":0.86},
+  {"from":"GBP","to":"EUR","rate":1.16},
+
+  {"from":"EUR","to":"JPY","rate":158.0},
+  {"from":"JPY","to":"EUR","rate":0.0063},
+
+  {"from":"GBP","to":"JPY","rate":184.0},
+  {"from":"JPY","to":"GBP","rate":0.0054}
+]
